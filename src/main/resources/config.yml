@@ -1,0 +1,44 @@
+# Radius (in blocks) around the spawn center that the event covers.
+# Only players inside this area are pulled into the event, and anyone who
+# walks/teleports out of it is removed (blindness cleared).
+# The center is the world spawn unless you use /herobrine setcenter.
+spawn-radius: 100
+
+# How many Herobrines must be found to win
+herobrine-count: 2
+
+# Event auto-ends with no loot after this many seconds (0 = never)
+time-limit-seconds: 600
+
+smite:
+  # Seconds after the start before everyone is smitten
+  delay-seconds: 10
+  # Damage dealt to every participant. 500 kills anyone without a totem.
+  damage: 500
+
+herobrine:
+  # Any spawnable entity type. ZOMBIE works everywhere.
+  # On 1.21.9+ you can try MANNEQUIN for a player-shaped body.
+  entity-type: ZOMBIE
+  # Minimum distance between the Herobrines
+  min-distance-between: 20
+  # Optional: put this player's head on the Herobrine (leave empty to skip)
+  head-owner: ""
+
+loot:
+  # How high above the ground the loot drops from
+  height: 40
+  # Loot falls randomly within this radius of the center
+  radius: 12
+  # Ticks between each dropped item
+  interval-ticks: 4
+
+# & color codes work. Placeholders: {player} {found} {total}
+messages:
+  start: "&4&l[Herobrine] &cHerobrine has awakened at spawn! You are blind... find him! (&f{total}&c to find)"
+  smite: "&4&l[Herobrine] &cHerobrine's wrath strikes everyone! Only totems will save you."
+  found: "&4&l[Herobrine] &f{found}/{total} Herobrine found by &e{player}"
+  complete: "&4&l[Herobrine] &aBoth Herobrines were found! Loot is falling from the sky at spawn!"
+  timeout: "&4&l[Herobrine] &cTime ran out. Herobrine vanished..."
+  stopped: "&4&l[Herobrine] &cThe event was stopped."
+  left: "&eYou left the event area."

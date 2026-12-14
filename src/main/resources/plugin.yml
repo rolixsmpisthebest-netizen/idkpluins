@@ -1,0 +1,17 @@
+name: HerobrineEvent
+version: 1.0.0
+main: me.herobrine.HerobrineEvent
+api-version: "1.21"
+description: Herobrine boss event at spawn.
+commands:
+  herobrine:
+    description: Herobrine event admin command.
+    usage: /herobrine <start|stop|status|setcenter|addloot|removeloot|listloot|clearloot|reload>
+    aliases: [hbevent]
+permissions:
+  herobrine.admin:
+    description: Manage the Herobrine event
+    default: op
+  herobrine.bypass:
+    description: Never gets pulled into the event (give to staff)
+    default: false
