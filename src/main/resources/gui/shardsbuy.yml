@@ -1,0 +1,26 @@
+fill:
+  enabled: false
+  material: "BLACK_STAINED_GLASS_PANE"
+  display-name: " "
+  slots: "0-26"
+
+confirm-menu:
+  rows: 3
+
+  confirm-purchase:
+    slot: 15
+    material: LIME_STAINED_GLASS_PANE
+    displayname: '&#04fc04ᴄᴏɴꜰɪʀᴍ'
+    lore: ['&fClick to buy']
+
+  decline-purchase:
+    slot: 11
+    material: RED_STAINED_GLASS_PANE
+    displayname: '&#fc0404ᴄᴀɴᴄᴇʟ'
+    lore: ['&fClick to cancel']
+
+  item-purchase:
+    slot: 13
+    lore:
+      - '&fAmount: &#A303F9%amount%x'
+      - '&fPrice: &#A303F9%price% Shards'

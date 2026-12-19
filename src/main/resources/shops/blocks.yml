@@ -1,0 +1,26 @@
+rows: 3
+pages: 1
+auto-slots: "1-7,9-17,20-25"                 # slots used by /addhanditem (first free slot / page is picked automatically)
+
+back-button:
+  displayname: '&#FF0000ʙᴀᴄᴋ'
+  material: RED_STAINED_GLASS_PANE
+  slot: 18
+  lore:
+    - '&fClick to return'
+
+icons:
+  previous-page-slot: 18
+  previous-page:
+    material: ARROW
+    displayname: "&#00fc88ᴘʀᴇᴠɪᴏᴜѕ"
+    lore:
+      - "&fClick to go to the previous page"
+  next-page-slot: 26
+  next-page:
+    material: ARROW
+    displayname: "&#00fc88ɴᴇxᴛ"
+    lore:
+      - "&fClick to go to the next page"
+
+items: {}

@@ -1,0 +1,90 @@
+rows: 3
+pages: 1
+# permission: shop.category.end     # optional: restrict this category
+auto-slots: "1-7,9-17,20-25"                 # slots used by /addhanditem (first free slot / page is picked automatically)
+
+back-button:
+  displayname: '&#FF0000ʙᴀᴄᴋ'
+  material: RED_STAINED_GLASS_PANE
+  slot: 18
+  lore:
+    - '&fClick to return'
+
+icons:
+  previous-page-slot: 18
+  previous-page:
+    material: ARROW
+    displayname: "&#00fc88ᴘʀᴇᴠɪᴏᴜꜱ"
+    lore:
+      - "&fClick to go to the previous page"
+  next-page-slot: 26
+  next-page:
+    material: ARROW
+    displayname: "&#00fc88ɴᴇxᴛ"
+    lore:
+      - "&fClick to go to the next page"
+
+items:
+  ender-chest:
+    material: ENDER_CHEST
+    price: 2500
+    page: 1
+    slot: 9
+    amount: 1
+
+  ender-pearl:
+    material: ENDER_PEARL
+    price: 75
+    page: 1
+    slot: 10
+    amount: 1
+
+  end-stone:
+    material: END_STONE
+    price: 128
+    page: 1
+    slot: 11
+    amount: 1
+
+  dragon-breath:
+    material: DRAGON_BREATH
+    price: 1000
+    page: 1
+    slot: 12
+    amount: 1
+
+  end-rod:
+    material: END_ROD
+    price: 100
+    page: 1
+    slot: 13
+    amount: 1
+
+  chorus-fruit:
+    material: CHORUS_FRUIT
+    price: 108
+    page: 1
+    slot: 14
+    amount: 1
+
+  popped-chorus-fruit:
+    material: POPPED_CHORUS_FRUIT
+    price: 24
+    page: 1
+    slot: 15
+    amount: 1
+
+  shulker-shell:
+    material: SHULKER_SHELL
+    price: 350
+    page: 1
+    slot: 16
+    amount: 1
+
+  shulker-box:
+    material: SHULKER_BOX
+    price: 800
+    page: 1
+    slot: 17
+    amount: 1
+

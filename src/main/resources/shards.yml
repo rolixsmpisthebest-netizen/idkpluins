@@ -1,0 +1,46 @@
+# Shard shop. Balance comes from the PlayerPoints plugin (soft-dependency).
+# Each purchase takes `price` points, then runs `give-command` from console.
+
+shards-enabled: true
+command: shards            # /shop shards
+
+main-menu:
+  slot: 26
+  material: AMETHYST_SHARD
+  displayname: '&#A303F9ꜱʜᴀʀᴅ ꜱʜᴏᴘ'
+  lore:
+    - '&fClick to view the shard shop'
+
+shard-shop:
+  rows: 3
+  back-button-slot: 18
+
+items:
+  common-key:
+    displayname: '&2ᴄᴏᴍᴍᴏɴ ᴋᴇʏ'
+    material: TRIPWIRE_HOOK
+    glow: false
+    give-command: crate givekey %player% common virtuell 1
+    price: 200
+    slot: 3
+    amount: 1
+    lore:
+      - '&fBuy Price: &#A303F9200x &#A303F9&lShards'
+  crimson-key:
+    displayname: '&4ᴄʀɪᴍꜱᴏɴ ᴋᴇʏ'
+    material: TRIPWIRE_HOOK
+    give-command: crate givekey %player% crimson virtuell 1
+    price: 2500
+    slot: 4
+    amount: 1
+    lore:
+      - '&fBuy Price: &#A303F92500x &#A303F9&lShards'
+  prime-key:
+    displayname: '&3ᴘʀɪᴍᴇ ᴋᴇʏ'
+    material: TRIPWIRE_HOOK
+    give-command: crate givekey %player% prime virtuell 1
+    price: 2000
+    slot: 5
+    amount: 1
+    lore:
+      - '&fBuy Price: &#A303F92000x &#A303F9&lShards'

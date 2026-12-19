@@ -1,0 +1,90 @@
+rows: 3
+pages: 1
+# permission: shop.category.nether     # optional: restrict this category
+auto-slots: "1-7,9-17,20-25"                 # slots used by /addhanditem (first free slot / page is picked automatically)
+
+back-button:
+  displayname: '&#FF0000ʙᴀᴄᴋ'
+  material: RED_STAINED_GLASS_PANE
+  slot: 18
+  lore:
+    - '&fClick to return'
+
+icons:
+  previous-page-slot: 18
+  previous-page:
+    material: ARROW
+    displayname: "&#00fc88ᴘʀᴇᴠɪᴏᴜꜱ"
+    lore:
+      - "&fClick to go to the previous page"
+  next-page-slot: 26
+  next-page:
+    material: ARROW
+    displayname: "&#00fc88ɴᴇxᴛ"
+    lore:
+      - "&fClick to go to the next page"
+
+items:
+  blaze-rod:
+    material: BLAZE_ROD
+    price: 150
+    page: 1
+    slot: 9
+    amount: 1
+
+  nether-wart:
+    material: NETHER_WART
+    price: 96
+    page: 1
+    slot: 10
+    amount: 1
+
+  glowstone-dust:
+    material: GLOWSTONE_DUST
+    price: 15
+    page: 1
+    slot: 11
+    amount: 1
+
+  magma-cream:
+    material: MAGMA_CREAM
+    price: 96
+    page: 1
+    slot: 12
+    amount: 1
+
+  ghast-tear:
+    material: GHAST_TEAR
+    price: 350
+    page: 1
+    slot: 13
+    amount: 1
+
+  quartz:
+    material: QUARTZ
+    price: 30
+    page: 1
+    slot: 14
+    amount: 1
+
+  soul-sand:
+    material: SOUL_SAND
+    price: 50
+    page: 1
+    slot: 15
+    amount: 1
+
+  magma-block:
+    material: MAGMA_BLOCK
+    price: 35
+    page: 1
+    slot: 16
+    amount: 1
+
+  crying-obsidian:
+    material: CRYING_OBSIDIAN
+    price: 150
+    page: 1
+    slot: 17
+    amount: 1
+

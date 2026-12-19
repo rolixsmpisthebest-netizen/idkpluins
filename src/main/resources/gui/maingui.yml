@@ -1,0 +1,100 @@
+main-menu:
+  rows: 3
+
+  fill:
+    enabled: false
+    material: "BLACK_STAINED_GLASS_PANE"
+    display-name: " "
+    slots: "0-26"
+
+  # action = category key to open, or leave empty and use "command" (run as the player)
+  # NOTE: the food category still exists - open it with /shop food, or add it here.
+  categories:
+    tools:
+      displayname: '&#00fc88ᴛᴏᴏʟѕ'
+      material: NETHERITE_PICKAXE
+      action: tools
+      slot: 3
+      command: ''
+      lore:
+        - '&fClick to view the tools shop'
+    spawners:
+      displayname: '&#00fc88ѕᴘᴀᴡɴᴇʀѕ'
+      material: SPAWNER
+      action: spawners
+      slot: 4
+      command: ''
+      lore:
+        - '&fClick to view the spawners shop'
+    misc:
+      displayname: '&#00fc88ᴍɪѕᴄ'
+      material: BELL
+      action: misc
+      slot: 5
+      command: ''
+      lore:
+        - '&fClick to view the misc shop'
+    end:
+      displayname: '&#00fc88ᴇɴᴅ'
+      material: END_STONE
+      action: end
+      slot: 11
+      command: ''
+      lore:
+        - '&fClick to view the end shop'
+    nether:
+      displayname: '&#00fc88ɴᴇᴛʜᴇʀ'
+      material: NETHERRACK
+      action: nether
+      slot: 12
+      command: ''
+      lore:
+        - '&fClick to view the nether shop'
+    gear:
+      displayname: '&#00fc88ɢᴇᴀʀ'
+      material: TOTEM_OF_UNDYING
+      action: gear
+      slot: 13
+      command: ''
+      lore:
+        - '&fClick to view the gear shop'
+    farming:
+      displayname: '&#00fc88ꜰᴀʀᴍɪɴɢ'
+      material: SUGAR_CANE
+      action: farming
+      slot: 14
+      command: ''
+      lore:
+        - '&fClick to view the farming shop'
+    blocks:
+      displayname: '&#00fc88ʙʟᴏᴄᴋѕ'
+      material: OAK_LOG
+      action: blocks
+      slot: 15
+      command: ''
+      lore:
+        - '&fClick to view the blocks shop'
+    storage:
+      displayname: '&#00fc88ѕᴛᴏʀᴀɢᴇ'
+      material: PURPLE_SHULKER_BOX
+      action: storage
+      slot: 21
+      command: ''
+      lore:
+        - '&fClick to view the storage shop'
+    redstone:
+      displayname: '&#00fc88ʀᴇᴅѕᴛᴏɴᴇ'
+      material: REDSTONE
+      action: redstone
+      slot: 22
+      command: ''
+      lore:
+        - '&fClick to view the redstone shop'
+    potions:
+      displayname: '&#00fc88ᴘᴏᴛɪᴏɴѕ'
+      material: BREWING_STAND
+      action: potions
+      slot: 23
+      command: ''
+      lore:
+        - '&fClick to view the potions shop'

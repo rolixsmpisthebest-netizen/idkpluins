@@ -1,17 +1,45 @@
-name: HerobrineEvent
-version: 1.0.0
-main: me.herobrine.HerobrineEvent
-api-version: "1.21"
-description: Herobrine boss event at spawn.
+name: rShop
+version: '1.6'
+main: com.rshop.RShop
+api-version: '1.21'
+description: ᴄᴇʟᴇѕᴛɪᴄ ѕʜᴏᴘ
+depend:
+  - Vault
+softdepend:
+  - PlayerPoints
+
 commands:
-  herobrine:
-    description: Herobrine event admin command.
-    usage: /herobrine <start|stop|status|setcenter|addloot|removeloot|listloot|clearloot|reload>
-    aliases: [hbevent]
+  shop:
+    description: Open the ᴄᴇʟᴇѕᴛɪᴄ ѕʜᴏᴘ
+    aliases: [shops]
+    permission: shop.use
+  addhanditem:
+    description: Add the item in your hand to a shop (slot and page are automatic)
+    permission: shop.add
+    usage: /addhanditem <shop> <price>
+
 permissions:
-  herobrine.admin:
-    description: Manage the Herobrine event
+  shop.admin:
     default: op
-  herobrine.bypass:
-    description: Never gets pulled into the event (give to staff)
-    default: false
+    children:
+      shop.reload: true
+      shop.edit: true
+      shop.add: true
+      shop.remove: true
+      shop.addshop: true
+      shop.removeshop: true
+      shop.use: true
+  shop.use:
+    default: true
+  shop.reload:
+    default: op
+  shop.edit:
+    default: op
+  shop.add:
+    default: op
+  shop.remove:
+    default: op
+  shop.addshop:
+    default: op
+  shop.removeshop:
+    default: op

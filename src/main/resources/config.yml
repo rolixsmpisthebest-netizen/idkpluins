@@ -1,44 +1,70 @@
-# Radius (in blocks) around the spawn center that the event covers.
-# Only players inside this area are pulled into the event, and anyone who
-# walks/teleports out of it is removed (blindness cleared).
-# The center is the world spawn unless you use /herobrine setcenter.
-spawn-radius: 100
+# ᴄᴇʟᴇѕᴛɪᴄ ѕʜᴏᴘ - main settings
+#
+# Permissions
+#   shop.use  shop.reload  shop.add  shop.remove  shop.addshop  shop.removeshop
 
-# How many Herobrines must be found to win
-herobrine-count: 2
+# Allow sub-commands for categories, e.g. "/shop end"
+command-shops: true
 
-# Event auto-ends with no loot after this many seconds (0 = never)
-time-limit-seconds: 600
+# Price line added to the lore of shop items.
+price-lore: "&a%price%"
+lore-line: 1            # position of the price line in the lore (1 = first)
 
-smite:
-  # Seconds after the start before everyone is smitten
-  delay-seconds: 10
-  # Damage dealt to every participant. 500 kills anyone without a totem.
-  damage: 500
+# If true and the inventory is full, bought items drop on the ground.
+full-inv-item-on-ground: false
 
-herobrine:
-  # Any spawnable entity type. ZOMBIE works everywhere.
-  # On 1.21.9+ you can try MANNEQUIN for a player-shaped body.
-  entity-type: ZOMBIE
-  # Minimum distance between the Herobrines
-  min-distance-between: 20
-  # Optional: put this player's head on the Herobrine (leave empty to skip)
-  head-owner: ""
+# Close the menu after a successful purchase? (false = stay open so you can buy again)
+close-on-purchase: false
 
-loot:
-  # How high above the ground the loot drops from
-  height: 40
-  # Loot falls randomly within this radius of the center
-  radius: 12
-  # Ticks between each dropped item
-  interval-ticks: 4
+# Bulk buy (bundle button in the confirm menu).
+# ON: Confirm fills up to `stacks` empty slots (hotbar first) with the amount shown, one stack per slot.
+bulk-buy:
+  enabled: true
+  stacks: 9
+  slot: 4
+  material: BUNDLE
+  name-off: '&cBulk Buy'
+  name-on: '&aBulk Buy &7(ON)'
+  lore-off:
+    - '&7Confirm will buy &a1x &7the amount'
+    - '&7shown, per stack.'
+    - ''
+    - '&eClick to enable bulk mode'
+  lore-on:
+    - '&7Confirm will buy &a{stacks} &7stacks of'
+    - '&7the amount shown.'
+    - ''
+    - '&aActive - click to turn off'
 
-# & color codes work. Placeholders: {player} {found} {total}
-messages:
-  start: "&4&l[Herobrine] &cHerobrine has awakened at spawn! You are blind... find him! (&f{total}&c to find)"
-  smite: "&4&l[Herobrine] &cHerobrine's wrath strikes everyone! Only totems will save you."
-  found: "&4&l[Herobrine] &f{found}/{total} Herobrine found by &e{player}"
-  complete: "&4&l[Herobrine] &aBoth Herobrines were found! Loot is falling from the sky at spawn!"
-  timeout: "&4&l[Herobrine] &cTime ran out. Herobrine vanished..."
-  stopped: "&4&l[Herobrine] &cThe event was stopped."
-  left: "&eYou left the event area."
+# Buy cooldown in seconds (0 = off)
+cooldown: 0
+
+# Max amount selectable in the confirm menu
+max-amount: 64
+
+economy:
+  currency-format: "#,##0.##"
+  abbreviations:
+    enabled: true
+    formats: ['K', 'M', 'B', 'T']
+
+# Every inventory title. %page% = page number, %category% = category display name
+gui-titles:
+  main: '&8ᴄᴇʟᴇѕᴛɪᴄ ѕʜᴏᴘ'
+  edit-suffix: ' &c(ᴇᴅɪᴛ)'   # added to titles in /shop edit mode
+  default: '&8ᴄᴇʟᴇѕᴛɪᴄ ѕʜᴏᴘ - %category% %page%'
+  end: '&8ᴄᴇʟᴇѕᴛɪᴄ ѕʜᴏᴘ - ᴇɴᴅ %page%'
+  gear: '&8ᴄᴇʟᴇѕᴛɪᴄ ѕʜᴏᴘ - ɢᴇᴀʀ %page%'
+  food: '&8ᴄᴇʟᴇѕᴛɪᴄ ѕʜᴏᴘ - ꜰᴏᴏᴅ %page%'
+  nether: '&8ᴄᴇʟᴇѕᴛɪᴄ ѕʜᴏᴘ - ɴᴇᴛʜᴇʀ %page%'
+  confirm: '&8ᴄᴇʟᴇѕᴛɪᴄ ѕʜᴏᴘ - ʙᴜʏɪɴɢ'
+  shards: '&8ᴄᴇʟᴇѕᴛɪᴄ ѕʜᴏᴘ - ꜱʜᴀʀᴅ ꜱʜᴏᴘ'
+  shards-confirm: '&8ᴄᴇʟᴇѕᴛɪᴄ ѕʜᴏᴘ - ʙᴜʏɪɴɢ ꜱʜᴀʀᴅ'
+
+sounds:
+  click-sound: "ui.button.click"
+  decline-sound: "entity.villager.no"
+  buy-sound: "entity.experience_orb.pickup"
+  open-sound: ""
+  add-item-sound: "entity.experience_orb.pickup"
+  failed-sound: "entity.villager.no"

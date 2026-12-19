@@ -1,0 +1,90 @@
+rows: 3
+pages: 1
+# permission: shop.category.food     # optional: restrict this category
+auto-slots: "1-7,9-17,20-25"                 # slots used by /addhanditem (first free slot / page is picked automatically)
+
+back-button:
+  displayname: '&#FF0000ʙᴀᴄᴋ'
+  material: RED_STAINED_GLASS_PANE
+  slot: 18
+  lore:
+    - '&fClick to return'
+
+icons:
+  previous-page-slot: 18
+  previous-page:
+    material: ARROW
+    displayname: "&#00fc88ᴘʀᴇᴠɪᴏᴜꜱ"
+    lore:
+      - "&fClick to go to the previous page"
+  next-page-slot: 26
+  next-page:
+    material: ARROW
+    displayname: "&#00fc88ɴᴇxᴛ"
+    lore:
+      - "&fClick to go to the next page"
+
+items:
+  potato:
+    material: POTATO
+    price: 96
+    page: 1
+    slot: 9
+    amount: 1
+
+  sweet-berries:
+    material: SWEET_BERRIES
+    price: 50
+    page: 1
+    slot: 10
+    amount: 1
+
+  melon-slice:
+    material: MELON_SLICE
+    price: 36
+    page: 1
+    slot: 11
+    amount: 1
+
+  carrot:
+    material: CARROT
+    price: 96
+    page: 1
+    slot: 12
+    amount: 1
+
+  apple:
+    material: APPLE
+    price: 25
+    page: 1
+    slot: 13
+    amount: 1
+
+  cooked-chicken:
+    material: COOKED_CHICKEN
+    price: 48
+    page: 1
+    slot: 14
+    amount: 1
+
+  cooked-beef:
+    material: COOKED_BEEF
+    price: 35
+    page: 1
+    slot: 15
+    amount: 1
+
+  golden-carrot:
+    material: GOLDEN_CARROT
+    price: 120
+    page: 1
+    slot: 16
+    amount: 1
+
+  golden-apple:
+    material: GOLDEN_APPLE
+    price: 250
+    page: 1
+    slot: 17
+    amount: 1
+

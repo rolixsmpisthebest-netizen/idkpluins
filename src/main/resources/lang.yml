@@ -1,0 +1,77 @@
+prefix-enable: false
+prefix: ''
+
+messages:
+  no-permission: '&cYou have no permission for that!'
+  player-only: 'Only players can use this command!'
+  reload-success: '&#00FF00Shop reloaded successfully!'
+  shop-unavailable: '&cThis shop is not available!'
+  not-enough-money: "&cYou don't have enough money!"
+  not-enough-shards: "&cYou don't have enough shards!"
+  transaction-failed: '&cTransaction failed, tell a server admin!'
+  inventory-full: '&cYour inventory is full!'
+  no-access: '&fYou cannot use this shop! &7({permission})'
+  cooldown: '&cPlease wait a few seconds!'
+  shards-unavailable: '&cThe shard shop is not available!'
+
+  edit-selected: '&aItem picked up! &fNow click the slot you want to move it to. &7(Click the item again to cancel)'
+  edit-removed: '&cItem removed from &f{shop} &7(page {page}, slot {slot})'
+  edit-cancelled: '&eMove cancelled.'
+  edit-moved: '&aItem moved to &fpage {page}, slot {slot}&a!'
+  edit-failed: '&fFailed to move item: &c{error}'
+
+  addhanditem-usage: '&cUsage: /addhanditem <shop> <price>'
+  addhanditem-shop-not-exist: '&cShop category "{shop}" does not exist!'
+  addhanditem-no-item: '&cYou must hold an item in your main hand!'
+  addhanditem-invalid-price: '&cInvalid price!'
+  addhanditem-success: '&fItem added to &#00FF00{shop}&f! &7(Page {page}, Slot {slot})'
+  addhanditem-failed: '&fFailed to add item: &c{error}&f!'
+
+  removeitem-usage: '&cUsage: /shop removeitem <shop> <slot> [page]'
+  removeitem-shop-not-exist: '&cShop category does not exist!'
+  removeitem-invalid-slot: '&cSlot invalid!'
+  removeitem-invalid-page: '&cPage must be 1 or greater!'
+  removeitem-item-not-found: '&cNo item found at slot {slot} on page {page} in {shop}!'
+  removeitem-success: '&aItem removed from {shop} (Slot: {slot}, Page: {page})!'
+  removeitem-failed: '&fFailed to remove item: &c{error}'
+
+  addshop-usage: '&cUsage: /shop addshop <name> <slot> <item> <displayname> <guiname>  &7(use _ for spaces)'
+  addshop-already-exists: '&cShop category {name} already exists!'
+  addshop-invalid-slot: '&cSlot invalid!'
+  addshop-invalid-material: '&cInvalid material "{material}"!'
+  addshop-success: '&aShop category "{name}" added successfully!'
+  addshop-failed: '&fFailed to add shop: &c{error}'
+
+  removeshop-usage: '&cUsage: /shop removeshop <slot>'
+  removeshop-invalid-slot: '&cSlot invalid!'
+  removeshop-no-shop-found: '&cNo shop found at slot {slot}!'
+  removeshop-success: '&aShop category removed from slot {slot}!'
+  removeshop-failed: '&fFailed to remove shop: &c{error}'
+
+purchase-success:
+  chat:
+    enabled: true
+    message: ["&fYou bought &a{item} &ffor &#00FF00{price}&f!"]
+  actionbar:
+    enabled: true
+    message: "&fYou bought &a{item} &ffor &#00FF00{price}&f!"
+  title:
+    enabled: false
+    message: ""
+  subtitle:
+    enabled: false
+    message: ""
+
+purchase-shards:
+  chat:
+    enabled: true
+    message: ["&fYou bought &a{item} &ffor &#00FF00{price} shards&f!"]
+  actionbar:
+    enabled: true
+    message: "&fYou bought &a{item} &ffor &#00FF00{price} shards&f!"
+  title:
+    enabled: false
+    message: ""
+  subtitle:
+    enabled: false
+    message: ""

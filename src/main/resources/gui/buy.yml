@@ -1,0 +1,59 @@
+# Placeholders: %price% %amount% %clicked-item% %clicked-amount%
+fill:
+  enabled: false
+  material: "BLACK_STAINED_GLASS_PANE"
+  display-name: " "
+  slots: "0-26"
+
+confirm-menu:
+  rows: 3
+
+  confirm-purchase:
+    slot: 23
+    material: LIME_STAINED_GLASS_PANE
+    displayname: '&#04fc04ᴄᴏɴꜰɪʀᴍ'
+    lore: ['&fClick to buy']
+
+  decline-purchase:
+    slot: 21
+    material: RED_STAINED_GLASS_PANE
+    displayname: '&#fc0404ᴄᴀɴᴄᴇʟ'
+    lore: ['&fClick to cancel']
+
+  item-purchase:
+    slot: 13
+    lore:
+      - '&fAmount: &a%amount%'
+      - '&fPrice: &a%price%'
+
+  # action: addN / removeN (N = number)
+  add1:
+    slot: 15
+    action: add1
+    material: LIME_STAINED_GLASS_PANE
+    displayname: '&aAdd 1'
+  add10:
+    slot: 16
+    action: add10
+    material: LIME_STAINED_GLASS_PANE
+    displayname: '&aAdd 10'
+  add64:
+    slot: 17
+    action: add64
+    material: LIME_STAINED_GLASS_PANE
+    displayname: '&aAdd 64'
+  remove1:
+    slot: 11
+    action: remove1
+    material: RED_STAINED_GLASS_PANE
+    displayname: '&cRemove 1'
+  remove10:
+    slot: 10
+    action: remove10
+    material: RED_STAINED_GLASS_PANE
+    displayname: '&cRemove 10'
+  remove64:
+    slot: 9
+    action: remove64
+    material: RED_STAINED_GLASS_PANE
+    displayname: '&cRemove 64'
